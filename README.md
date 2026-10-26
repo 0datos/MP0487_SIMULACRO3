@@ -1,4 +1,5 @@
 # RetailFlow - Retail Business Management System
+<img width="518" height="293" alt="image" src="https://github.com/user-attachments/assets/c41bde9d-9ead-4228-86ed-86972e855aca" />
 
 A comprehensive command-line retail management application built with Dart. This application demonstrates interactive CLI development, collection management, order processing, inventory tracking, and business analytics for modern retail operations.
 
